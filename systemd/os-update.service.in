@@ -3,7 +3,7 @@ Description=Update of system
 Documentation=man:os-update(8)
 Documentation=https://manpages.opensuse.org/os-update.8
 Wants=network.target network-online.target
-After=network.target local-fs.target
+After=network.target network-online.target local-fs.target
 
 [Service]
 Type=oneshot
